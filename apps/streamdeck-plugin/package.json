@@ -19,6 +19,6 @@
   "dependencies": {
     "@elgato/streamdeck": "^3.0.3",
     "@meet-deck/protocol": "0.2.1",
-    "ws": "^8.22.0"
+    "ws": "^8.23.0"
   }
 }
